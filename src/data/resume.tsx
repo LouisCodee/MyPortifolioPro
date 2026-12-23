@@ -1,7 +1,7 @@
 export const DATA = {
-  name: "David Modetus",
+  name: "Louis Richard",
   initials: "DM",
-  url: "https://davidmodetus.vercel.app",
+  url: "https://louisrichard.vercel.app",
   description: "Full-stack developer building modern web applications.",
   avatarUrl: "/me.png",
 } as const;
